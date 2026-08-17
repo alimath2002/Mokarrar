@@ -1,0 +1,176 @@
+
+
+        /* ---------- NAVBAR ---------- */
+
+
+        /* Brand / Logo */
+  
+
+        .brand span {
+            color: #60a5fa;
+        }
+
+        /* ---------- NAVIGATION LINKS ---------- */
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 0.5rem;
+            align-items: center;
+            background: #0f172a;
+        }
+
+     nav   li {
+            position: relative;
+        }
+        nav{ background: #15850d;}
+
+        /* Main link styling */
+       nav  li a {
+            color: #e2e8f0;
+            text-decoration: none;
+            padding: 0.6rem 1.2rem;
+            font-size: 1rem;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            transition: background 0.2s, color 0.2s;
+            white-space: nowrap;
+        }
+
+
+
+        /* Dropdown arrow */
+         li a > .arrow  {
+            font-size: 0.6rem;
+            margin-left: 4px;
+            transition: transform 0.25s ease-in;
+            color: #94a3b8;
+        }
+
+        nav li:hover > a  .arrow  {
+            transform: rotate(180deg);
+        }
+
+        /* ---------- DROPDOWN MENU ---------- */
+        .dropdown {
+            position: absolute;
+            top: calc(100% + 8px);
+            left: -10em;
+            background: #1e1f3aea;
+            min-width: 210px;
+            border-radius: 10px;
+            padding: 3%;
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-8px);
+            transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+            list-style: none;
+            border: 1px solid #e2e8f0;
+        }
+
+        .dropdown .dropdown{
+            background: #1e1f3a;
+            top: calc(-70%);
+            left: -13em;
+            z-index: 99999;
+            font-size: medium;
+            padding: 0%;
+        }
+                .dropdown .dropdown li{
+
+            font-size: medium;
+            padding: 0%;
+        }
+        /* Show dropdown on hover */
+         li:hover > .dropdown{
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .dropdown li a {
+            color: #1a2332;
+            padding: 0.55rem 1.2rem;
+            border-left: 3px solid transparent;
+            font-size: 0.92rem;
+            font-weight: 450;
+            border-radius: 0;
+            background: transparent;
+            display: block;
+            text-align: center;
+            justify-content: center;
+
+            align-items: center;
+
+        }
+   nav a:hover{
+    background: rgb(1, 16, 75);
+   }
+     .dropdown li a:hover {
+    background: rgb(1, 16, 75);
+            color: #0f172a;
+            text-align: center;
+        }
+
+      .dropdown .divider {
+            height: 1px;
+            margin: 0.3rem 1rem;
+        }
+
+        /* ---------- PAGE CONTENT ---------- */
+   nav  .content {
+         
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: calc(100vh - 68px);
+            padding: 2rem;
+            text-align: center;
+        }
+
+
+
+      nav  .card {
+            background: #ffffff;
+            padding: 3rem 4rem;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            max-width: 550px;
+        }
+
+      nav  .card h1 {
+            font-size: 2rem;
+            color: #0f172a;
+            margin-bottom: 0.5rem;
+        }
+    nav li ul li > .dropdown{overflow: hidden;}
+     nav  .card p {
+            color: #475569;
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        .card .badge {
+            display: inline-block;
+            margin-top: 1rem;
+            background: #eff6ff;
+            color: #2563eb;
+            padding: 0.25rem 1.2rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        @media (max-width: 640px) {
+            .navbar {
+                padding: 0 1rem;
+            }
+          nav  .card {
+                padding: 2rem 1.5rem;
+            }
+          nav  .card h1 {
+                font-size: 1.5rem;
+            }
+        }
